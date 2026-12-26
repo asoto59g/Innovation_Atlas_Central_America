@@ -1,0 +1,396 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Atlas bilingüe y abierto de ciencia, tecnología, instituciones e innovación territorial (ADM0 y ADM1) en América Central. 100 % gratuito, sin claves API, con soporte PostgreSQL/PostGIS.">
+  <meta property="og:title" content="Atlas of Innovation | Central America">
+  <meta property="og:description" content="Plataforma regional abierta (7 países, 97 regiones ADM1, 333 instituciones OpenAlex) con API libre y stack PostgreSQL/PostGIS.">
+  <meta property="og:type" content="website">
+  <meta name="theme-color" content="#071827">
+  <title>Atlas de Innovación | América Central</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' fill='%23071827'/%3E%3Crect x='4' y='4' width='56' height='56' fill='none' stroke='%2350d3d0' stroke-width='3'/%3E%3Ctext x='32' y='42' text-anchor='middle' font-family='Arial,sans-serif' font-weight='700' font-size='28' fill='%2350d3d0'%3EA%3Ctspan fill='%239ce2b3' font-size='18' dy='-10'%3E%2B%3C/tspan%3E%3C/text%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://unpkg.com">
+  <link rel="preconnect" href="https://cdn.jsdelivr.net">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main" data-i18n="skipToContent">Saltar al contenido principal</a>
+  <div class="shell">
+    <header class="topbar">
+      <a class="brand" href="#" aria-label="Atlas of Innovation home">
+        <span class="brand-mark" aria-hidden="true">A<span>+</span></span>
+        <span><strong>ATLAS OF INNOVATION</strong><small>CENTRAL AMERICA · AMÉRICA CENTRAL</small></span>
+      </a>
+      <nav id="mainNav" class="main-nav" aria-label="Navegación principal">
+        <a href="#explorer" data-i18n="navExplorer">Explorador</a>
+        <a href="#subnational" data-i18n="navSubnational">Departamentos</a>
+        <a href="#indicators" data-i18n="navIndicators">Indicadores</a>
+        <a href="#coverage" data-i18n="navCoverage">Cobertura</a>
+        <a href="#methodology" data-i18n="navMethod">Metodología</a>
+        <a href="#sources" data-i18n="navSources">Fuentes</a>
+      </nav>
+      <div class="header-actions">
+        <span class="live-dot" aria-hidden="true"></span>
+        <span class="status-label" data-i18n="openData">SIN API KEY · LIBRE</span>
+        <button id="langToggle" class="lang-toggle" type="button" aria-label="Switch language to English">EN</button>
+        <button id="menuToggle" class="menu-toggle" type="button" aria-expanded="false" aria-controls="mainNav" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </header>
+
+    <main id="main">
+      <section class="hero">
+        <div class="hero-copy">
+          <div class="eyebrow"><span></span><span data-i18n="eyebrow">INTELIGENCIA TERRITORIAL · 7 PAÍSES · 97 REGIONES ADM1</span></div>
+          <h1><span data-i18n="heroLine1">Mapeando el futuro</span><br><em data-i18n="heroLine2">de la innovación.</em></h1>
+          <p data-i18n="heroText">Una plataforma regional abierta y 100 % gratuita —sin claves API ni suscripciones— con capas nacionales, departamentales, instituciones científicas verificadas y stack PostgreSQL/PostGIS.</p>
+          <div class="hero-cta">
+            <a class="button primary" href="#explorer"><span data-i18n="exploreAtlas">Explorar el atlas</span> <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#subnational" data-i18n="exploreAdm1">Ver departamentos (ADM1)</a>
+          </div>
+          <div class="hero-meta"><span>08° N — 17° N</span><i aria-hidden="true"></i><span>77° W — 92° W</span><i aria-hidden="true"></i><span id="heroVersion">v0.3.0</span><i aria-hidden="true"></i><span>POSTGIS READY</span></div>
+        </div>
+        <div class="hero-art" aria-hidden="true">
+          <div class="orbit orbit-one"></div>
+          <div class="orbit orbit-two"></div>
+          <div class="globe">
+            <div class="globe-grid"></div>
+            <div class="land-shape"></div>
+            <span class="node n1"></span>
+            <span class="node n2"></span>
+            <span class="node n3"></span>
+            <span class="node n4"></span>
+          </div>
+          <div class="art-label label-top">OPEN DATA · NO AUTH<br>POSTGIS + OPENALEX</div>
+          <div class="art-label label-bottom">7 COUNTRIES <b>·</b> 97 ADM1</div>
+        </div>
+      </section>
+
+      <section class="stats-strip" aria-label="Atlas coverage">
+        <div><strong>07</strong><span data-i18n="countries">Países</span></div>
+        <div><strong id="statAdm1">97</strong><span data-i18n="adm1Stat">Regiones ADM1</span></div>
+        <div><strong id="statInstitutions">333</strong><span data-i18n="institutionsStat">Instituciones</span></div>
+        <div><strong id="statObservations">605</strong><span data-i18n="observationsStat">Obs. Banco Mundial</span></div>
+        <p data-i18n="coverageNote">Belice (6) · Guatemala (22) · Honduras (18) · El Salvador (14) · Nicaragua (17) · Costa Rica (7) · Panamá (13)</p>
+      </section>
+
+      <section id="explorer" class="section explorer-section">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span><span data-i18n="section01">01 / EXPLORACIÓN REGIONAL</span></div>
+            <h2 data-i18n="mapTitle">Panorama de innovación</h2>
+          </div>
+          <p data-i18n="mapIntro">Alterna entre límites nacionales (ADM0), departamentos/provincias (ADM1) y puntos reales de universidades y centros indexados en OpenAlex. Nunca se asignan indicadores nacionales a provincias.</p>
+        </div>
+        <div class="explorer-grid">
+          <div class="map-panel">
+            <div class="panel-top map-panel-head">
+              <div>
+                <strong data-i18n="regionalMap">MAPA INTERACTIVO</strong>
+                <small id="mapSubLabel" data-i18n="mapSub">Límites nacionales · Natural Earth 1:50m</small>
+              </div>
+              <div class="panel-top-actions wrap">
+                <div class="segmented compact" role="group" aria-label="Nivel geográfico del mapa">
+                  <button id="layerCountries" class="seg-btn active" type="button" aria-pressed="true" data-i18n="layerCountries">Países (7)</button>
+                  <button id="layerAdm1" class="seg-btn" type="button" aria-pressed="false" data-i18n="layerAdm1">Departamentos (97)</button>
+                </div>
+                <button id="toggleInstitutions" class="mini-button toggle-btn" type="button" aria-pressed="false" data-i18n="toggleInst">Instituciones</button>
+                <button id="resetMap" class="mini-button" type="button" data-i18n="resetMap">Ver región</button>
+              </div>
+            </div>
+            <div id="adm1LegendBar" class="adm1-legend-bar hidden">
+              <label for="adm1MetricSelect" data-i18n="adm1MetricLabel">CAPA ADM1 (OPENALEX)</label>
+              <select id="adm1MetricSelect" class="compact-select">
+                <option value="institutions_count" data-i18n="metricInst">Instituciones indexadas</option>
+                <option value="works_count" data-i18n="metricWorks">Publicaciones (OpenAlex)</option>
+                <option value="cited_by_count" data-i18n="metricCited">Citas (OpenAlex)</option>
+                <option value="none" data-i18n="metricNone">Solo límites</option>
+              </select>
+              <div id="choroplethLegend" class="choropleth-legend"></div>
+            </div>
+            <div id="map" role="application" aria-label="Mapa interactivo de América Central"></div>
+            <div class="map-footer">
+              <span id="mapStatus" role="status" aria-live="polite" data-i18n="loadingMap">Cargando cartografía…</span>
+              <span>© OpenStreetMap · CARTO · geoBoundaries · Natural Earth · OpenAlex</span>
+            </div>
+          </div>
+
+          <aside class="country-panel" aria-live="polite">
+            <div class="panel-top">
+              <div>
+                <strong id="profileHeaderTitle" data-i18n="countryProfile">PERFIL PAÍS</strong>
+                <small id="profileHeaderSub" data-i18n="selectedCountry">Territorio seleccionado</small>
+              </div>
+              <span class="country-index" id="countryIndex">06 / 07</span>
+            </div>
+
+            <!-- Country (ADM0) Profile -->
+            <div id="countryProfileView" class="country-content">
+              <div class="country-head">
+                <div class="country-flag" id="countryFlag" aria-hidden="true">🇨🇷</div>
+                <div>
+                  <div class="country-name" id="countryName">Costa Rica</div>
+                  <div class="country-region" id="countryRegion">AMÉRICA CENTRAL</div>
+                </div>
+              </div>
+              <div class="country-metrics">
+                <div><span data-i18n="availableIndicators">Indicadores disponibles</span><strong id="availableCount">0 / 7</strong></div>
+                <div><span data-i18n="latestYear">Último año observado</span><strong id="latestYear">—</strong></div>
+              </div>
+              <div id="countryIndicatorList" class="country-indicator-list" aria-label="Indicadores del país seleccionado"></div>
+              <div class="country-actions split">
+                <button id="countryDetails" class="button outline" type="button">
+                  <span data-i18n="viewIndicators">Ver gráfico</span> <span aria-hidden="true">↗</span>
+                </button>
+                <button id="countryOpenAdm1" class="button outline" type="button">
+                  <span data-i18n="viewCountryAdm1">Sus regiones</span> <span aria-hidden="true">→</span>
+                </button>
+              </div>
+            </div>
+
+            <!-- ADM1 Department / Province Profile -->
+            <div id="adm1ProfileView" class="country-content hidden">
+              <div class="country-head">
+                <div class="country-flag" id="adm1Flag" aria-hidden="true">🇨🇷</div>
+                <div>
+                  <div class="country-name" id="adm1Name">San José</div>
+                  <div class="country-region" id="adm1Meta">CR-SJ · PROVINCIA · COSTA RICA</div>
+                </div>
+              </div>
+              <div class="country-metrics three">
+                <div><span data-i18n="adm1InstShort">Instituciones</span><strong id="adm1InstCount">0</strong></div>
+                <div><span data-i18n="adm1WorksShort">Publicaciones</span><strong id="adm1WorksCount">0</strong></div>
+                <div><span data-i18n="adm1CitedShort">Citas</span><strong id="adm1CitedCount">0</strong></div>
+              </div>
+              <div class="adm1-source-line" id="adm1SourceLine"></div>
+              <div class="sub-list-title" data-i18n="adm1TopInstTitle">Instituciones verificadas (OpenAlex)</div>
+              <div id="adm1InstList" class="adm1-inst-list"></div>
+              <div class="country-actions split">
+                <button id="backToCountryBtn" class="button outline" type="button">
+                  <span aria-hidden="true">←</span> <span data-i18n="backToCountry">Ficha país</span>
+                </button>
+                <a class="button outline" href="#subnational">
+                  <span data-i18n="openAdm1Table">Ver tabla</span> <span aria-hidden="true">↓</span>
+                </a>
+              </div>
+            </div>
+
+            <div class="country-selector" id="countrySelector" role="group" aria-label="Seleccionar país"></div>
+          </aside>
+        </div>
+      </section>
+
+      <section id="subnational" class="section subnational-section">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span><span data-i18n="sectionSubnational">02 / DATOS DEPARTAMENTALES (ADM1)</span></div>
+            <h2 data-i18n="subnationalTitle">97 territorios con límites oficiales.</h2>
+          </div>
+          <p data-i18n="subnationalIntro">Conteo real de universidades, centros e instituciones de investigación indexadas en OpenAlex (CC0) y geolocalizadas dentro de cada departamento, provincia, distrito o comarca. Cero significa sin registros indexados en OpenAlex.</p>
+        </div>
+
+        <div class="indicator-toolbar">
+          <div class="toolbar-field grow">
+            <label for="adm1Search" data-i18n="searchAdm1Label">BUSCAR TERRITORIO O INSTITUCIÓN</label>
+            <input id="adm1Search" type="search" class="text-input" placeholder="Ej. San José, Guatemala, Zamorano, PA-8…" data-i18n-placeholder="searchAdm1Placeholder">
+          </div>
+          <div class="toolbar-field">
+            <label for="adm1CountryFilter" data-i18n="filterCountryLabel">PAÍS</label>
+            <select id="adm1CountryFilter"></select>
+          </div>
+          <div class="toolbar-field">
+            <label for="adm1Sort" data-i18n="sortLabel">ORDENAR POR</label>
+            <select id="adm1Sort">
+              <option value="works_count" data-i18n="sortWorks">Publicaciones (desc)</option>
+              <option value="institutions_count" data-i18n="sortInst">Instituciones (desc)</option>
+              <option value="cited_by_count" data-i18n="sortCited">Citas (desc)</option>
+              <option value="name" data-i18n="sortName">Nombre (A–Z)</option>
+            </select>
+          </div>
+          <div class="toolbar-actions">
+            <button id="exportAdm1Csv" class="action-button" type="button"><span aria-hidden="true">↓</span> <span data-i18n="exportAdm1Csv">CSV ADM1</span></button>
+            <button id="exportInstCsv" class="action-button" type="button"><span aria-hidden="true">↓</span> <span data-i18n="exportInstCsv">CSV Inst.</span></button>
+          </div>
+        </div>
+
+        <div class="subnational-meta" id="subnationalMeta"></div>
+
+        <div class="coverage-wrap adm1-table-wrap">
+          <table id="adm1Table" class="adm1-table">
+            <thead>
+              <tr>
+                <th data-i18n="colCode">Código</th>
+                <th data-i18n="colRegion">Territorio</th>
+                <th data-i18n="colCountry">País</th>
+                <th data-i18n="colType">Tipo</th>
+                <th class="num" data-i18n="colInst">Inst.</th>
+                <th class="num" data-i18n="colEdu">Edu.</th>
+                <th class="num" data-i18n="colWorks">Obras</th>
+                <th class="num" data-i18n="colCited">Citas</th>
+                <th data-i18n="colSource">Límite</th>
+              </tr>
+            </thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div id="adm1AuditNote" class="audit-footnote"></div>
+      </section>
+
+      <section id="indicators" class="section indicators-section">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span><span data-i18n="section02">03 / PANEL DE INDICADORES</span></div>
+            <h2 data-i18n="indicatorTitle">Medir lo que importa.</h2>
+          </div>
+          <p data-i18n="indicatorIntro">Indicadores nacionales comparables del Banco Mundial. Funciona en modo estático (GitHub Pages) o conectado directamente a tu instancia local gratuita de PostgreSQL/PostGIS + PostgREST.</p>
+        </div>
+
+        <div id="dataMetaBar" class="data-meta-bar" role="status" aria-live="polite">
+          <span id="dataStatusDot" class="status-dot pending" aria-hidden="true"></span>
+          <span id="dataStatusText" data-i18n="loading">Cargando…</span>
+          <span id="backendBadge" class="backend-badge">ESTÁTICO</span>
+          <span id="dataFreshness" class="data-freshness"></span>
+        </div>
+
+        <div class="indicator-toolbar">
+          <div class="toolbar-field grow">
+            <label for="indicatorSelect" data-i18n="chooseIndicator">INDICADOR</label>
+            <select id="indicatorSelect"></select>
+          </div>
+          <div class="toolbar-field" id="yearField">
+            <label for="yearSelect" data-i18n="yearLabel">AÑO</label>
+            <select id="yearSelect"><option value="latest">Más reciente disponible</option></select>
+          </div>
+          <div class="toolbar-actions">
+            <div class="segmented" role="group" aria-label="Modo de visualización">
+              <button id="modeCompare" class="seg-btn active" type="button" aria-pressed="true" data-i18n="viewComparison">Comparación</button>
+              <button id="modeSeries" class="seg-btn" type="button" aria-pressed="false" data-i18n="viewSeries">Serie histórica</button>
+            </div>
+            <button id="exportCsv" class="action-button" type="button"><span aria-hidden="true">↓</span> <span data-i18n="exportCsv">CSV</span></button>
+            <button id="refreshData" class="action-button accent" type="button"><span class="refresh-icon" aria-hidden="true">↻</span> <span data-i18n="refresh">Actualizar</span></button>
+          </div>
+        </div>
+
+        <div class="indicator-layout">
+          <div class="chart-card">
+            <div class="chart-head">
+              <div>
+                <strong id="chartTitle">Gasto en I+D (% del PIB)</strong>
+                <small id="chartUnit">% del PIB</small>
+              </div>
+              <span class="chart-tag" id="chartTag" data-i18n="countryComparison">COMPARACIÓN ENTRE PAÍSES</span>
+            </div>
+            <div class="chart-wrap"><canvas id="comparisonChart" role="img" aria-label="Gráfico comparativo de indicadores"></canvas></div>
+            <div class="chart-note" id="chartNote" data-i18n="chartNote">Se muestran únicamente observaciones publicadas. Los vacíos no equivalen a cero.</div>
+            <div id="chartTable" class="chart-values-grid" aria-label="Valores por país"></div>
+          </div>
+
+          <div class="indicator-list-card">
+            <div class="list-head">
+              <strong data-i18n="indicatorCatalog">CATÁLOGO DE INDICADORES</strong>
+              <span id="indicatorCount">07</span>
+            </div>
+            <div id="indicatorList" class="indicator-list"></div>
+          </div>
+        </div>
+      </section>
+
+      <section id="coverage" class="section coverage-section">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span><span data-i18n="sectionCoverage">04 / AUDITORÍA DE COBERTURA</span></div>
+            <h2 data-i18n="coverageTitle">Transparencia sobre los vacíos.</h2>
+          </div>
+          <p data-i18n="coverageIntro">Cada celda muestra cuántas observaciones publicadas existen y el rango temporal disponible. Haz clic en cualquier celda para abrir ese país e indicador.</p>
+        </div>
+        <div class="coverage-wrap">
+          <table id="coverageTable" class="coverage-table">
+            <thead></thead>
+            <tbody></tbody>
+          </table>
+        </div>
+        <div class="coverage-legend">
+          <span><i class="cov-swatch cov-high"></i> <span data-i18n="covHigh">12+ obs</span></span>
+          <span><i class="cov-swatch cov-mid"></i> <span data-i18n="covMid">6–11 obs</span></span>
+          <span><i class="cov-swatch cov-low"></i> <span data-i18n="covLow">1–5 obs</span></span>
+          <span><i class="cov-swatch cov-none"></i> <span data-i18n="covNone">Sin dato</span></span>
+        </div>
+      </section>
+
+      <section class="section dimensions-section">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span><span data-i18n="section03">05 / MARCO DE INNOVACIÓN</span></div>
+            <h2 data-i18n="dimensionsTitle">Seis dimensiones. Una región.</h2>
+          </div>
+          <p data-i18n="dimensionsIntro">El atlas organiza la evidencia en dimensiones complementarias. Las métricas departamentales actuales cubren instituciones y producción científica indexada en OpenAlex.</p>
+        </div>
+        <div class="dimension-grid">
+          <article class="dimension-card"><span>01</span><div class="dimension-icon" aria-hidden="true">⌘</div><h3 data-i18n="dimScience">Ciencia e investigación</h3><p data-i18n="dimScienceText">Publicaciones, investigadores, universidades, centros y producción científica.</p><small>SCIENCE · R&amp;D</small></article>
+          <article class="dimension-card"><span>02</span><div class="dimension-icon" aria-hidden="true">◈</div><h3 data-i18n="dimTech">Tecnología y conocimiento</h3><p data-i18n="dimTechText">Patentes, adopción digital, conectividad y exportaciones de alta tecnología.</p><small>TECHNOLOGY · IP</small></article>
+          <article class="dimension-card"><span>03</span><div class="dimension-icon" aria-hidden="true">↗</div><h3 data-i18n="dimEntre">Emprendimiento</h3><p data-i18n="dimEntreText">Startups, incubadoras, aceleradoras, nuevas empresas e inversión.</p><small>STARTUPS · VENTURE</small></article>
+          <article class="dimension-card"><span>04</span><div class="dimension-icon" aria-hidden="true">◎</div><h3 data-i18n="dimInvest">Inversión e I+D</h3><p data-i18n="dimInvestText">Gasto en investigación, inversión pública y privada y financiamiento.</p><small>INVESTMENT · R&amp;D</small></article>
+          <article class="dimension-card"><span>05</span><div class="dimension-icon" aria-hidden="true">⌁</div><h3 data-i18n="dimHuman">Capital humano</h3><p data-i18n="dimHumanText">Educación superior, formación STEM, talento y capacidades digitales.</p><small>PEOPLE · SKILLS</small></article>
+          <article class="dimension-card"><span>06</span><div class="dimension-icon" aria-hidden="true">▧</div><h3 data-i18n="dimDevelop">Desarrollo territorial</h3><p data-i18n="dimDevelopText">Productividad, empleo, infraestructura, conectividad y especialización regional.</p><small>PLACE · ECONOMY</small></article>
+        </div>
+      </section>
+
+      <section id="methodology" class="section methodology-section">
+        <div class="method-copy">
+          <div class="eyebrow"><span></span><span data-i18n="section04">06 / METODOLOGÍA Y POSTGIS</span></div>
+          <h2 data-i18n="methodTitle">Primero la evidencia. Después los rankings.</h2>
+          <p data-i18n="methodText">Toda la plataforma —datos, APIs y base espacial— es 100 % libre, gratuita y sin claves API. PostgreSQL 16 + PostGIS 3.4 + PostgREST + pg_featureserv se ejecutan localmente mediante docker-compose.yml o psql, permitiendo consultas espaciales reales y conexión directa desde QGIS.</p>
+          <div class="postgis-box">
+            <code>docker compose up -d</code>
+            <span>→ <strong data-i18n="postgisHint">API PostgREST en</strong> <a href="?api=http://localhost:3000" data-i18n="tryLocalApi">?api=http://localhost:3000</a></span>
+          </div>
+        </div>
+        <div class="method-steps">
+          <div><b>01</b><span><strong data-i18n="methodStep1">Recolectar (sin API key)</strong><small data-i18n="methodStep1Text">Banco Mundial, geoBoundaries, Natural Earth y OpenAlex.</small></span></div>
+          <div><b>02</b><span><strong data-i18n="methodStep2">Validar y unir en espacio</strong><small data-i18n="methodStep2Text">Point-in-polygon ADM1, detección de coordenadas anómalas y nulos explícitos.</small></span></div>
+          <div><b>03</b><span><strong data-i18n="methodStep3">Almacenar en PostGIS</strong><small data-i18n="methodStep3Text">SRID 4326, índices GIST, áreas geodésicas y RPCs GeoJSON.</small></span></div>
+          <div><b>04</b><span><strong data-i18n="methodStep4">Publicar y conectar</strong><small data-i18n="methodStep4Text">GitHub Pages estático, PostgREST anónimo y OGC Features para QGIS.</small></span></div>
+        </div>
+      </section>
+
+      <section id="sources" class="section sources-section">
+        <div class="section-heading">
+          <div>
+            <div class="eyebrow"><span></span><span data-i18n="section05">07 / FUENTES Y STACK 100 % LIBRE</span></div>
+            <h2 data-i18n="sourcesTitle">Sin registros. Sin claves API.</h2>
+          </div>
+          <p data-i18n="sourcesIntro">Todas las APIs, cartografías y herramientas del stack son abiertas, gratuitas y operan sin autorización ni cuotas pagadas.</p>
+        </div>
+        <div class="source-grid">
+          <a href="https://data.worldbank.org/" target="_blank" rel="noopener"><b>WORLD BANK API v2</b><span data-i18n="sourceWB">Indicadores nacionales de desarrollo e I+D</span><small>CC BY 4.0 · NO API KEY ↗</small></a>
+          <a href="https://www.geoboundaries.org/" target="_blank" rel="noopener"><b>GEOBOUNDARIES gbOpen</b><span data-i18n="sourceGB">Límites departamentales y provinciales ADM1</span><small>ODbL / CC BY · NO API KEY ↗</small></a>
+          <a href="https://www.naturalearthdata.com/" target="_blank" rel="noopener"><b>NATURAL EARTH</b><span data-i18n="sourceNE">Límites ADM0 y respaldo completo NIC (17/17)</span><small>PUBLIC DOMAIN · NO API KEY ↗</small></a>
+          <a href="https://openalex.org/" target="_blank" rel="noopener"><b>OPENALEX API</b><span data-i18n="sourceOpenAlex">333 instituciones, obras y citas geolocalizadas</span><small>CC0 · NO API KEY ↗</small></a>
+          <a href="https://postgis.net/" target="_blank" rel="noopener"><b>POSTGRESQL / POSTGIS</b><span data-i18n="sourcePostGIS">Base espacial autohospedada con índices GIST</span><small>OPEN SOURCE · DOCKER / PSQL ↗</small></a>
+          <a href="https://postgrest.org/" target="_blank" rel="noopener"><b>POSTGREST + PG_FEATURESERV</b><span data-i18n="sourceREST">REST/GeoJSON anónimo y OGC Features para QGIS</span><small>MIT / APACHE 2.0 · NO AUTH ↗</small></a>
+        </div>
+      </section>
+
+      <section id="dataNotice" class="data-notice">
+        <span aria-hidden="true">i</span>
+        <p><strong data-i18n="dataNoticeTitle">Nota sobre los datos</strong><br><span id="dataNoticeText" data-i18n="dataNoticeText">Los indicadores nacionales provienen del Banco Mundial y los registros departamentales de instituciones verificadas en OpenAlex. Los vacíos permanecen como nulos y no se sustituyen por ceros ni estimaciones.</span></p>
+      </section>
+    </main>
+
+    <footer>
+      <a class="brand footer-brand" href="#"><span class="brand-mark" aria-hidden="true">A<span>+</span></span><span><strong>ATLAS OF INNOVATION</strong><small>CENTRAL AMERICA</small></span></a>
+      <span>OPEN DATA · ZERO API KEYS · POSTGIS READY</span>
+      <span>© <span id="yearNow"></span> · <span data-i18n="footerText">Proyecto abierto en desarrollo</span></span>
+    </footer>
+  </div>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.7/dist/chart.umd.min.js"></script>
+  <script src="assets/app.js"></script>
+</body>
+</html>

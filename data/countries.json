@@ -1,0 +1,44 @@
+[
+  {
+    "iso3": "BLZ",
+    "name_en": "Belize",
+    "name_es": "Belice",
+    "iso2": "BZ"
+  },
+  {
+    "iso3": "GTM",
+    "name_en": "Guatemala",
+    "name_es": "Guatemala",
+    "iso2": "GT"
+  },
+  {
+    "iso3": "HND",
+    "name_en": "Honduras",
+    "name_es": "Honduras",
+    "iso2": "HN"
+  },
+  {
+    "iso3": "SLV",
+    "name_en": "El Salvador",
+    "name_es": "El Salvador",
+    "iso2": "SV"
+  },
+  {
+    "iso3": "NIC",
+    "name_en": "Nicaragua",
+    "name_es": "Nicaragua",
+    "iso2": "NI"
+  },
+  {
+    "iso3": "CRI",
+    "name_en": "Costa Rica",
+    "name_es": "Costa Rica",
+    "iso2": "CR"
+  },
+  {
+    "iso3": "PAN",
+    "name_en": "Panama",
+    "name_es": "Panamá",
+    "iso2": "PA"
+  }
+]

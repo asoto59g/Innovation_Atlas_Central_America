@@ -1,0 +1,87 @@
+name: Deploy Atlas to GitHub Pages
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: "pages"
+  cancel-in-progress: true
+
+jobs:
+  build:
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+      - name: Validate static project, subnational data and PostGIS artifacts
+        run: |
+          test -f index.html
+          test -f assets/app.js
+          test -f assets/styles.css
+          test -f docker-compose.yml
+          test -f db/init/001_schema.sql
+          test -f db/init/002_api_views.sql
+          test -f db/seed/003_seed_data.sql
+          test -f data/countries.json
+          test -f data/indicators.json
+          test -f data/central_america.geojson
+          test -f data/subnational_adm1.geojson
+          test -f data/subnational_summary.json
+          test -f data/institutions.json
+          python3 -m py_compile scripts/update_world_bank.py scripts/update_subnational.py scripts/build_postgis_seed.py
+          python3 - <<'EOF'
+          import json
+          from pathlib import Path
+
+          countries = json.loads(Path("data/countries.json").read_text(encoding="utf-8"))
+          iso3 = {c["iso3"] for c in countries}
+          assert len(iso3) == 7, f"Expected 7 countries, got {len(iso3)}"
+
+          indicators = json.loads(Path("data/indicators.json").read_text(encoding="utf-8"))
+          assert "metadata" in indicators and "countries" in indicators
+          assert iso3.issubset(indicators["countries"].keys())
+
+          adm0 = json.loads(Path("data/central_america.geojson").read_text(encoding="utf-8"))
+          assert adm0.get("type") == "FeatureCollection"
+          assert {f["properties"]["iso3"] for f in adm0["features"]} == iso3
+
+          adm1 = json.loads(Path("data/subnational_adm1.geojson").read_text(encoding="utf-8"))
+          assert adm1.get("type") == "FeatureCollection"
+          adm1_codes = [f["properties"]["adm1_code"] for f in adm1["features"]]
+          assert len(adm1_codes) == 97 and len(set(adm1_codes)) == 97
+          assert {f["properties"]["iso3"] for f in adm1["features"]} == iso3
+
+          inst = json.loads(Path("data/institutions.json").read_text(encoding="utf-8"))
+          assert len(inst["institutions"]) > 0
+
+          summary = json.loads(Path("data/subnational_summary.json").read_text(encoding="utf-8"))
+          assert len(summary["regions"]) == 97
+
+          seed = Path("db/seed/003_seed_data.sql").read_text(encoding="utf-8")
+          assert "BEGIN;" in seed and "COMMIT;" in seed and "ST_CollectionExtract" in seed
+          print(
+              "Validation passed:",
+              len(iso3), "countries,",
+              len(adm1_codes), "ADM1 regions,",
+              len(inst["institutions"]), "institutions",
+          )
+          EOF
+      - name: Upload artifact
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: "."
+      - name: Deploy
+        id: deployment
+        uses: actions/deploy-pages@v4

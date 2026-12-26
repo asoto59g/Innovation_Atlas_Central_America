@@ -1,0 +1,3632 @@
+{
+  "metadata": {
+    "title": "Atlas of Innovation — Central America",
+    "version": "0.2.0",
+    "source": "World Bank Indicators API",
+    "api_endpoint": "https://api.worldbank.org/v2",
+    "generated_at": "2026-12-26T14:06:25.431600+00:00",
+    "period": {
+      "start": 2010,
+      "end": 2026
+    },
+    "notes": "Latest available observations; gaps remain null and are not treated as zero.",
+    "source_last_updated": "2026-12-16",
+    "summary": {
+      "countries": 7,
+      "indicators": 7,
+      "series_total": 49,
+      "series_with_data": 45,
+      "series_failed": 0,
+      "series_preserved": 0,
+      "non_null_observations": 605,
+      "total_rows": 784
+    }
+  },
+  "countries": {
+    "BLZ": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": null
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": null
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": null
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 28.2
+            },
+            {
+              "year": 2011,
+              "value": 30.70000076
+            },
+            {
+              "year": 2012,
+              "value": 31.0
+            },
+            {
+              "year": 2013,
+              "value": 33.59999847
+            },
+            {
+              "year": 2014,
+              "value": 38.70000076
+            },
+            {
+              "year": 2015,
+              "value": 41.59000015
+            },
+            {
+              "year": 2016,
+              "value": 44.57569885
+            },
+            {
+              "year": 2017,
+              "value": 48.8771019
+            },
+            {
+              "year": 2018,
+              "value": 53.59360123
+            },
+            {
+              "year": 2019,
+              "value": 58.76520157
+            },
+            {
+              "year": 2020,
+              "value": 64.43589783
+            },
+            {
+              "year": 2021,
+              "value": 70.65370178
+            },
+            {
+              "year": 2022,
+              "value": 69.98329926
+            },
+            {
+              "year": 2023,
+              "value": 70.18720245
+            },
+            {
+              "year": 2024,
+              "value": 80.00582262
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 0.0
+            },
+            {
+              "year": 2011,
+              "value": 0.00849872249032101
+            },
+            {
+              "year": 2012,
+              "value": 0.0
+            },
+            {
+              "year": 2013,
+              "value": 0.0
+            },
+            {
+              "year": 2014,
+              "value": 0.0
+            },
+            {
+              "year": 2015,
+              "value": 0.0
+            },
+            {
+              "year": 2016,
+              "value": 0.0
+            },
+            {
+              "year": 2017,
+              "value": 8.17033581469156e-05
+            },
+            {
+              "year": 2018,
+              "value": 0.0665460206063414
+            },
+            {
+              "year": 2019,
+              "value": 0.0
+            },
+            {
+              "year": 2020,
+              "value": 0.938240933761362
+            },
+            {
+              "year": 2021,
+              "value": 0.191639909392131
+            },
+            {
+              "year": 2022,
+              "value": 0.0
+            },
+            {
+              "year": 2023,
+              "value": 0.0
+            },
+            {
+              "year": 2024,
+              "value": 0.000191087699111545
+            },
+            {
+              "year": 2025,
+              "value": 0.0
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 21.5657291412354
+            },
+            {
+              "year": 2011,
+              "value": 21.5464000701904
+            },
+            {
+              "year": 2012,
+              "value": 24.0271606445312
+            },
+            {
+              "year": 2013,
+              "value": 24.0045299530029
+            },
+            {
+              "year": 2014,
+              "value": 24.0154590606689
+            },
+            {
+              "year": 2015,
+              "value": 23.4350605010986
+            },
+            {
+              "year": 2016,
+              "value": 24.4760093688965
+            },
+            {
+              "year": 2017,
+              "value": 24.731689453125
+            },
+            {
+              "year": 2018,
+              "value": 24.5883407592773
+            },
+            {
+              "year": 2019,
+              "value": 25.1387405395508
+            },
+            {
+              "year": 2020,
+              "value": 25.9421691894531
+            },
+            {
+              "year": 2021,
+              "value": 23.6813907623291
+            },
+            {
+              "year": 2022,
+              "value": 23.976770401001
+            },
+            {
+              "year": 2023,
+              "value": 22.3734092712402
+            },
+            {
+              "year": 2024,
+              "value": 24.8098602294922
+            },
+            {
+              "year": 2025,
+              "value": 26.5145092010498
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 9747.82582002068
+            },
+            {
+              "year": 2011,
+              "value": 9721.88097408008
+            },
+            {
+              "year": 2012,
+              "value": 9303.37855817681
+            },
+            {
+              "year": 2013,
+              "value": 9525.83098330292
+            },
+            {
+              "year": 2014,
+              "value": 9489.91221343966
+            },
+            {
+              "year": 2015,
+              "value": 9536.39163129003
+            },
+            {
+              "year": 2016,
+              "value": 9398.0407584353
+            },
+            {
+              "year": 2017,
+              "value": 9119.73727109848
+            },
+            {
+              "year": 2018,
+              "value": 9497.63998618357
+            },
+            {
+              "year": 2019,
+              "value": 10501.1081359683
+            },
+            {
+              "year": 2020,
+              "value": 9638.09547398156
+            },
+            {
+              "year": 2021,
+              "value": 11716.1676400184
+            },
+            {
+              "year": 2022,
+              "value": 13457.1469360814
+            },
+            {
+              "year": 2023,
+              "value": 13697.4824072475
+            },
+            {
+              "year": 2024,
+              "value": 14232.1221242721
+            },
+            {
+              "year": 2025,
+              "value": 14849.3611654276
+            }
+          ]
+        }
+      }
+    },
+    "GTM": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 0.04421
+            },
+            {
+              "year": 2011,
+              "value": 0.04894
+            },
+            {
+              "year": 2012,
+              "value": 0.04543
+            },
+            {
+              "year": 2013,
+              "value": 0.03916
+            },
+            {
+              "year": 2014,
+              "value": 0.02949
+            },
+            {
+              "year": 2015,
+              "value": 0.03064
+            },
+            {
+              "year": 2016,
+              "value": 0.02311
+            },
+            {
+              "year": 2017,
+              "value": 0.02955
+            },
+            {
+              "year": 2018,
+              "value": 0.02938
+            },
+            {
+              "year": 2019,
+              "value": 0.02642
+            },
+            {
+              "year": 2020,
+              "value": 0.04888
+            },
+            {
+              "year": 2021,
+              "value": 0.05835
+            },
+            {
+              "year": 2022,
+              "value": 0.00549
+            },
+            {
+              "year": 2023,
+              "value": 0.0061
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 25.28604
+            },
+            {
+              "year": 2011,
+              "value": 25.2655
+            },
+            {
+              "year": 2012,
+              "value": 27.51046
+            },
+            {
+              "year": 2013,
+              "value": 17.78271
+            },
+            {
+              "year": 2014,
+              "value": 20.79155
+            },
+            {
+              "year": 2015,
+              "value": 22.74408
+            },
+            {
+              "year": 2016,
+              "value": 22.71149
+            },
+            {
+              "year": 2017,
+              "value": 14.49246
+            },
+            {
+              "year": 2018,
+              "value": 13.28356
+            },
+            {
+              "year": 2019,
+              "value": 14.95967
+            },
+            {
+              "year": 2020,
+              "value": 17.2968
+            },
+            {
+              "year": 2021,
+              "value": 14.52588
+            },
+            {
+              "year": 2022,
+              "value": 4.40398
+            },
+            {
+              "year": 2023,
+              "value": 1.44569
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 7.0
+            },
+            {
+              "year": 2011,
+              "value": 4.0
+            },
+            {
+              "year": 2012,
+              "value": 7.0
+            },
+            {
+              "year": 2013,
+              "value": 4.0
+            },
+            {
+              "year": 2014,
+              "value": 10.0
+            },
+            {
+              "year": 2015,
+              "value": 7.0
+            },
+            {
+              "year": 2016,
+              "value": 3.0
+            },
+            {
+              "year": 2017,
+              "value": 3.0
+            },
+            {
+              "year": 2018,
+              "value": 6.0
+            },
+            {
+              "year": 2019,
+              "value": 7.0
+            },
+            {
+              "year": 2020,
+              "value": 7.0
+            },
+            {
+              "year": 2021,
+              "value": 9.0
+            },
+            {
+              "year": 2022,
+              "value": 7.0
+            },
+            {
+              "year": 2023,
+              "value": 4.0
+            },
+            {
+              "year": 2024,
+              "value": 8.0
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 10.5
+            },
+            {
+              "year": 2011,
+              "value": 12.30000019
+            },
+            {
+              "year": 2012,
+              "value": 16.0
+            },
+            {
+              "year": 2013,
+              "value": 19.70000076
+            },
+            {
+              "year": 2014,
+              "value": 23.39999962
+            },
+            {
+              "year": 2015,
+              "value": 28.80590057
+            },
+            {
+              "year": 2016,
+              "value": 34.50930023
+            },
+            {
+              "year": 2017,
+              "value": 37.90000153
+            },
+            {
+              "year": 2018,
+              "value": 41.5
+            },
+            {
+              "year": 2019,
+              "value": 44.4010498385
+            },
+            {
+              "year": 2020,
+              "value": 47.51229858
+            },
+            {
+              "year": 2021,
+              "value": 50.84164945
+            },
+            {
+              "year": 2022,
+              "value": 54.40430069
+            },
+            {
+              "year": 2023,
+              "value": 56.72669983
+            },
+            {
+              "year": 2024,
+              "value": 60.22140121
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 6.33675998210945
+            },
+            {
+              "year": 2011,
+              "value": 4.97164484250859
+            },
+            {
+              "year": 2012,
+              "value": 5.07039725439092
+            },
+            {
+              "year": 2013,
+              "value": 5.14501106587835
+            },
+            {
+              "year": 2014,
+              "value": 5.38681285513024
+            },
+            {
+              "year": 2015,
+              "value": 5.4761635770507
+            },
+            {
+              "year": 2016,
+              "value": 5.81591535262668
+            },
+            {
+              "year": 2017,
+              "value": 5.34358147059366
+            },
+            {
+              "year": 2018,
+              "value": 5.31041212978891
+            },
+            {
+              "year": 2019,
+              "value": 4.91934688390265
+            },
+            {
+              "year": 2020,
+              "value": 6.05086394466785
+            },
+            {
+              "year": 2021,
+              "value": 5.16708104325419
+            },
+            {
+              "year": 2022,
+              "value": 4.97162403170951
+            },
+            {
+              "year": 2023,
+              "value": 5.77662450839393
+            },
+            {
+              "year": 2024,
+              "value": 5.39604303984542
+            },
+            {
+              "year": 2025,
+              "value": 6.90704447576903
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 15.764289855957
+            },
+            {
+              "year": 2011,
+              "value": 16.5138893127441
+            },
+            {
+              "year": 2012,
+              "value": 17.0216007232666
+            },
+            {
+              "year": 2013,
+              "value": 19.8165302276611
+            },
+            {
+              "year": 2014,
+              "value": 18.5762996673584
+            },
+            {
+              "year": 2015,
+              "value": 22.4889907836914
+            },
+            {
+              "year": 2016,
+              "value": 16.54992848
+            },
+            {
+              "year": 2017,
+              "value": 17.65840101
+            },
+            {
+              "year": 2018,
+              "value": 18.14005236
+            },
+            {
+              "year": 2019,
+              "value": 23.3026008605957
+            },
+            {
+              "year": 2020,
+              "value": 19.12269576
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": 28.7261905670166
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 6510.0998092869
+            },
+            {
+              "year": 2011,
+              "value": 6784.44712953621
+            },
+            {
+              "year": 2012,
+              "value": 7258.31667467883
+            },
+            {
+              "year": 2013,
+              "value": 7699.94541247252
+            },
+            {
+              "year": 2014,
+              "value": 8236.65929901848
+            },
+            {
+              "year": 2015,
+              "value": 8934.00261178396
+            },
+            {
+              "year": 2016,
+              "value": 9201.42836046355
+            },
+            {
+              "year": 2017,
+              "value": 9560.17783462722
+            },
+            {
+              "year": 2018,
+              "value": 9946.80252245268
+            },
+            {
+              "year": 2019,
+              "value": 10755.8801029589
+            },
+            {
+              "year": 2020,
+              "value": 10947.3711292197
+            },
+            {
+              "year": 2021,
+              "value": 11825.141273764
+            },
+            {
+              "year": 2022,
+              "value": 13008.2565459864
+            },
+            {
+              "year": 2023,
+              "value": 13751.6084364486
+            },
+            {
+              "year": 2024,
+              "value": 14393.0528302577
+            },
+            {
+              "year": 2025,
+              "value": 15197.0831415083
+            }
+          ]
+        }
+      }
+    },
+    "HND": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": 0.01497
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": 0.03994
+            },
+            {
+              "year": 2018,
+              "value": 0.06394
+            },
+            {
+              "year": 2019,
+              "value": 0.05997
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": 22.29506
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": 34.42048
+            },
+            {
+              "year": 2018,
+              "value": 201.94053
+            },
+            {
+              "year": 2019,
+              "value": 187.83669
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": 2.0
+            },
+            {
+              "year": 2012,
+              "value": 8.0
+            },
+            {
+              "year": 2013,
+              "value": 6.0
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": 4.0
+            },
+            {
+              "year": 2016,
+              "value": 10.0
+            },
+            {
+              "year": 2017,
+              "value": 4.0
+            },
+            {
+              "year": 2018,
+              "value": 8.0
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 11.09
+            },
+            {
+              "year": 2011,
+              "value": 15.9
+            },
+            {
+              "year": 2012,
+              "value": 18.12
+            },
+            {
+              "year": 2013,
+              "value": 17.8
+            },
+            {
+              "year": 2014,
+              "value": 23.0
+            },
+            {
+              "year": 2015,
+              "value": 27.1395454834
+            },
+            {
+              "year": 2016,
+              "value": 29.5282180796
+            },
+            {
+              "year": 2017,
+              "value": 31.7357924661
+            },
+            {
+              "year": 2018,
+              "value": 36.0400608231
+            },
+            {
+              "year": 2019,
+              "value": 39.388352185
+            },
+            {
+              "year": 2020,
+              "value": 45.24829865
+            },
+            {
+              "year": 2021,
+              "value": 51.95159912
+            },
+            {
+              "year": 2022,
+              "value": 56.88069916
+            },
+            {
+              "year": 2023,
+              "value": 58.0685997
+            },
+            {
+              "year": 2024,
+              "value": 58.62269974
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 2.63147112668519
+            },
+            {
+              "year": 2011,
+              "value": 1.7275797030392
+            },
+            {
+              "year": 2012,
+              "value": 2.79523111001148
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": 2.57978490075374
+            },
+            {
+              "year": 2015,
+              "value": 1.30847133128199
+            },
+            {
+              "year": 2016,
+              "value": 2.83717179282699
+            },
+            {
+              "year": 2017,
+              "value": 3.12358554921908
+            },
+            {
+              "year": 2018,
+              "value": 1.96264426487614
+            },
+            {
+              "year": 2019,
+              "value": 1.96086912582269
+            },
+            {
+              "year": 2020,
+              "value": 4.06990705871472
+            },
+            {
+              "year": 2021,
+              "value": 1.4495499920383
+            },
+            {
+              "year": 2022,
+              "value": 2.964108027286
+            },
+            {
+              "year": 2023,
+              "value": 3.30891556062124
+            },
+            {
+              "year": 2024,
+              "value": 3.87334759570957
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 19.2757606506348
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": 18.9442901611328
+            },
+            {
+              "year": 2013,
+              "value": 19.4476795196533
+            },
+            {
+              "year": 2014,
+              "value": 19.7241897583008
+            },
+            {
+              "year": 2015,
+              "value": 20.3152599334717
+            },
+            {
+              "year": 2016,
+              "value": 21.0025405883789
+            },
+            {
+              "year": 2017,
+              "value": 24.5585594177246
+            },
+            {
+              "year": 2018,
+              "value": 26.3838195800781
+            },
+            {
+              "year": 2019,
+              "value": 25.7277507781982
+            },
+            {
+              "year": 2020,
+              "value": 22.9520019
+            },
+            {
+              "year": 2021,
+              "value": 22.59716289
+            },
+            {
+              "year": 2022,
+              "value": 22.26246983
+            },
+            {
+              "year": 2023,
+              "value": 22.4930095672607
+            },
+            {
+              "year": 2024,
+              "value": 23.2925891876221
+            },
+            {
+              "year": 2025,
+              "value": 24.9688892364502
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 3757.5464205017
+            },
+            {
+              "year": 2011,
+              "value": 3900.71136173339
+            },
+            {
+              "year": 2012,
+              "value": 4016.34609101802
+            },
+            {
+              "year": 2013,
+              "value": 4137.32682377809
+            },
+            {
+              "year": 2014,
+              "value": 4460.05742833175
+            },
+            {
+              "year": 2015,
+              "value": 4845.59566521125
+            },
+            {
+              "year": 2016,
+              "value": 5186.15897417161
+            },
+            {
+              "year": 2017,
+              "value": 5620.65455247733
+            },
+            {
+              "year": 2018,
+              "value": 5633.38323845191
+            },
+            {
+              "year": 2019,
+              "value": 5784.93081057111
+            },
+            {
+              "year": 2020,
+              "value": 5384.69831983039
+            },
+            {
+              "year": 2021,
+              "value": 6202.98078812036
+            },
+            {
+              "year": 2022,
+              "value": 6804.41504589356
+            },
+            {
+              "year": 2023,
+              "value": 7184.25562362375
+            },
+            {
+              "year": 2024,
+              "value": 7502.56902428309
+            },
+            {
+              "year": 2025,
+              "value": 7871.09129065536
+            }
+          ]
+        }
+      }
+    },
+    "SLV": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 0.07806
+            },
+            {
+              "year": 2011,
+              "value": 0.0355
+            },
+            {
+              "year": 2012,
+              "value": 0.03397
+            },
+            {
+              "year": 2013,
+              "value": 0.06387
+            },
+            {
+              "year": 2014,
+              "value": 0.09377
+            },
+            {
+              "year": 2015,
+              "value": 0.14348
+            },
+            {
+              "year": 2016,
+              "value": 0.14493
+            },
+            {
+              "year": 2017,
+              "value": 0.18078
+            },
+            {
+              "year": 2018,
+              "value": 0.16531
+            },
+            {
+              "year": 2019,
+              "value": 0.17477
+            },
+            {
+              "year": 2020,
+              "value": 0.16299
+            },
+            {
+              "year": 2021,
+              "value": 0.16252
+            },
+            {
+              "year": 2022,
+              "value": 0.14333
+            },
+            {
+              "year": 2023,
+              "value": 0.1024
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": 64.78066
+            },
+            {
+              "year": 2016,
+              "value": 67.49915
+            },
+            {
+              "year": 2017,
+              "value": 65.55077
+            },
+            {
+              "year": 2018,
+              "value": 73.49466
+            },
+            {
+              "year": 2019,
+              "value": 75.70551
+            },
+            {
+              "year": 2020,
+              "value": 59.77671
+            },
+            {
+              "year": 2021,
+              "value": 65.31984
+            },
+            {
+              "year": 2022,
+              "value": 57.61826
+            },
+            {
+              "year": 2023,
+              "value": 55.47028
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": 7.0
+            },
+            {
+              "year": 2016,
+              "value": 4.0
+            },
+            {
+              "year": 2017,
+              "value": 4.0
+            },
+            {
+              "year": 2018,
+              "value": 3.0
+            },
+            {
+              "year": 2019,
+              "value": 1.0
+            },
+            {
+              "year": 2020,
+              "value": 4.0
+            },
+            {
+              "year": 2021,
+              "value": 2.0
+            },
+            {
+              "year": 2022,
+              "value": 4.0
+            },
+            {
+              "year": 2023,
+              "value": 9.0
+            },
+            {
+              "year": 2024,
+              "value": 6.0
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 15.9
+            },
+            {
+              "year": 2011,
+              "value": 18.89999962
+            },
+            {
+              "year": 2012,
+              "value": 20.3213877242
+            },
+            {
+              "year": 2013,
+              "value": 23.1093
+            },
+            {
+              "year": 2014,
+              "value": 24.7617121459
+            },
+            {
+              "year": 2015,
+              "value": 26.8026049601
+            },
+            {
+              "year": 2016,
+              "value": 28.99710083
+            },
+            {
+              "year": 2017,
+              "value": 33.8207289049
+            },
+            {
+              "year": 2018,
+              "value": 43.79999924
+            },
+            {
+              "year": 2019,
+              "value": 50.4911940674
+            },
+            {
+              "year": 2020,
+              "value": 54.60136976
+            },
+            {
+              "year": 2021,
+              "value": 57.26380157
+            },
+            {
+              "year": 2022,
+              "value": 60.05609894
+            },
+            {
+              "year": 2023,
+              "value": 62.61989975
+            },
+            {
+              "year": 2024,
+              "value": 66.47769928
+            },
+            {
+              "year": 2025,
+              "value": 82.24387
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 7.32301147785948
+            },
+            {
+              "year": 2011,
+              "value": 6.63578377381464
+            },
+            {
+              "year": 2012,
+              "value": 6.00783784534244
+            },
+            {
+              "year": 2013,
+              "value": 5.65538655234915
+            },
+            {
+              "year": 2014,
+              "value": 5.65258610761317
+            },
+            {
+              "year": 2015,
+              "value": 4.97701394933062
+            },
+            {
+              "year": 2016,
+              "value": 5.37320139679434
+            },
+            {
+              "year": 2017,
+              "value": 5.73736147193314
+            },
+            {
+              "year": 2018,
+              "value": 6.12699337415169
+            },
+            {
+              "year": 2019,
+              "value": 5.14076264668843
+            },
+            {
+              "year": 2020,
+              "value": 6.37122274852995
+            },
+            {
+              "year": 2021,
+              "value": 7.17516150721425
+            },
+            {
+              "year": 2022,
+              "value": 7.8500188873406
+            },
+            {
+              "year": 2023,
+              "value": 6.40401071272118
+            },
+            {
+              "year": 2024,
+              "value": 5.52223295863255
+            },
+            {
+              "year": 2025,
+              "value": 6.57148951442858
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 26.3151702880859
+            },
+            {
+              "year": 2011,
+              "value": 27.3248596191406
+            },
+            {
+              "year": 2012,
+              "value": 28.0979099273682
+            },
+            {
+              "year": 2013,
+              "value": 27.0655002593994
+            },
+            {
+              "year": 2014,
+              "value": 26.4927406311035
+            },
+            {
+              "year": 2015,
+              "value": 26.5068492889404
+            },
+            {
+              "year": 2016,
+              "value": 26.4739894866943
+            },
+            {
+              "year": 2017,
+              "value": 27.1003894805908
+            },
+            {
+              "year": 2018,
+              "value": 27.8541393280029
+            },
+            {
+              "year": 2019,
+              "value": 28.4044399261475
+            },
+            {
+              "year": 2020,
+              "value": 31.1301403045654
+            },
+            {
+              "year": 2021,
+              "value": 30.7642307281494
+            },
+            {
+              "year": 2022,
+              "value": 32.2415199279785
+            },
+            {
+              "year": 2023,
+              "value": 33.3253593444824
+            },
+            {
+              "year": 2024,
+              "value": 33.8112983703613
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 6245.91049709088
+            },
+            {
+              "year": 2011,
+              "value": 6593.67806808022
+            },
+            {
+              "year": 2012,
+              "value": 6708.39032246284
+            },
+            {
+              "year": 2013,
+              "value": 7092.58852133297
+            },
+            {
+              "year": 2014,
+              "value": 7503.71105811981
+            },
+            {
+              "year": 2015,
+              "value": 7933.73697858999
+            },
+            {
+              "year": 2016,
+              "value": 8455.61614773971
+            },
+            {
+              "year": 2017,
+              "value": 8965.21890863454
+            },
+            {
+              "year": 2018,
+              "value": 9203.76216310773
+            },
+            {
+              "year": 2019,
+              "value": 9756.7521864595
+            },
+            {
+              "year": 2020,
+              "value": 9392.68913817943
+            },
+            {
+              "year": 2021,
+              "value": 10809.713399518
+            },
+            {
+              "year": 2022,
+              "value": 11874.0814332285
+            },
+            {
+              "year": 2023,
+              "value": 12667.4662723491
+            },
+            {
+              "year": 2024,
+              "value": 13258.1805069986
+            },
+            {
+              "year": 2025,
+              "value": 14101.177467668
+            }
+          ]
+        }
+      }
+    },
+    "NIC": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": 0.08344
+            },
+            {
+              "year": 2012,
+              "value": 0.10449
+            },
+            {
+              "year": 2013,
+              "value": 0.10284
+            },
+            {
+              "year": 2014,
+              "value": 0.08935
+            },
+            {
+              "year": 2015,
+              "value": 0.10742
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": null
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": null
+            },
+            {
+              "year": 2015,
+              "value": null
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": 2.0
+            },
+            {
+              "year": 2012,
+              "value": 4.0
+            },
+            {
+              "year": 2013,
+              "value": 3.0
+            },
+            {
+              "year": 2014,
+              "value": 1.0
+            },
+            {
+              "year": 2015,
+              "value": null
+            },
+            {
+              "year": 2016,
+              "value": null
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": null
+            },
+            {
+              "year": 2021,
+              "value": null
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 10.0
+            },
+            {
+              "year": 2011,
+              "value": 10.6
+            },
+            {
+              "year": 2012,
+              "value": 13.5
+            },
+            {
+              "year": 2013,
+              "value": 15.5
+            },
+            {
+              "year": 2014,
+              "value": 17.60000038
+            },
+            {
+              "year": 2015,
+              "value": 19.70429993
+            },
+            {
+              "year": 2016,
+              "value": 24.57180023
+            },
+            {
+              "year": 2017,
+              "value": 30.39999962
+            },
+            {
+              "year": 2018,
+              "value": 33.9129982
+            },
+            {
+              "year": 2019,
+              "value": 39.01079941
+            },
+            {
+              "year": 2020,
+              "value": 44.87490082
+            },
+            {
+              "year": 2021,
+              "value": 51.62039948
+            },
+            {
+              "year": 2022,
+              "value": 59.38000107
+            },
+            {
+              "year": 2023,
+              "value": 60.30120087
+            },
+            {
+              "year": 2024,
+              "value": 61.39550018
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 5.37471860113166
+            },
+            {
+              "year": 2011,
+              "value": 6.71165299008518
+            },
+            {
+              "year": 2012,
+              "value": 0.245001979336069
+            },
+            {
+              "year": 2013,
+              "value": 0.367682069502376
+            },
+            {
+              "year": 2014,
+              "value": 0.468464498033893
+            },
+            {
+              "year": 2015,
+              "value": 0.583114233618528
+            },
+            {
+              "year": 2016,
+              "value": 0.798662569451357
+            },
+            {
+              "year": 2017,
+              "value": 0.599501195254011
+            },
+            {
+              "year": 2018,
+              "value": 0.676886131607261
+            },
+            {
+              "year": 2019,
+              "value": 1.06257046280076
+            },
+            {
+              "year": 2020,
+              "value": 0.537956804975234
+            },
+            {
+              "year": 2021,
+              "value": 1.21798820225134
+            },
+            {
+              "year": 2022,
+              "value": 1.25539321315719
+            },
+            {
+              "year": 2023,
+              "value": 0.804653157141111
+            },
+            {
+              "year": 2024,
+              "value": 0.596452227371355
+            },
+            {
+              "year": 2025,
+              "value": 0.416440391417792
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 15.94494404
+            },
+            {
+              "year": 2011,
+              "value": 16.48080921
+            },
+            {
+              "year": 2012,
+              "value": 17.21173905
+            },
+            {
+              "year": 2013,
+              "value": 17.14220868
+            },
+            {
+              "year": 2014,
+              "value": 18.02104786
+            },
+            {
+              "year": 2015,
+              "value": 18.2354388
+            },
+            {
+              "year": 2016,
+              "value": 18.67368278
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": 20.14459582
+            },
+            {
+              "year": 2019,
+              "value": 18.49833538
+            },
+            {
+              "year": 2020,
+              "value": 19.44529341
+            },
+            {
+              "year": 2021,
+              "value": 20.66901752
+            },
+            {
+              "year": 2022,
+              "value": 20.00003196
+            },
+            {
+              "year": 2023,
+              "value": 30.3635101318359
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 4042.2207126331
+            },
+            {
+              "year": 2011,
+              "value": 4324.71007244236
+            },
+            {
+              "year": 2012,
+              "value": 4507.94302866696
+            },
+            {
+              "year": 2013,
+              "value": 4710.57243158513
+            },
+            {
+              "year": 2014,
+              "value": 5067.74639018687
+            },
+            {
+              "year": 2015,
+              "value": 5448.89226010317
+            },
+            {
+              "year": 2016,
+              "value": 5882.35447896239
+            },
+            {
+              "year": 2017,
+              "value": 6225.33113626085
+            },
+            {
+              "year": 2018,
+              "value": 5935.17285288641
+            },
+            {
+              "year": 2019,
+              "value": 5981.1112968883
+            },
+            {
+              "year": 2020,
+              "value": 6274.08951715739
+            },
+            {
+              "year": 2021,
+              "value": 7119.173554286
+            },
+            {
+              "year": 2022,
+              "value": 7795.41545817257
+            },
+            {
+              "year": 2023,
+              "value": 8326.76862721426
+            },
+            {
+              "year": 2024,
+              "value": 8720.82203609479
+            },
+            {
+              "year": 2025,
+              "value": 9283.90653133428
+            }
+          ]
+        }
+      }
+    },
+    "CRI": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 0.4799
+            },
+            {
+              "year": 2011,
+              "value": 0.46235
+            },
+            {
+              "year": 2012,
+              "value": 0.54713
+            },
+            {
+              "year": 2013,
+              "value": 0.54253
+            },
+            {
+              "year": 2014,
+              "value": 0.55627
+            },
+            {
+              "year": 2015,
+              "value": 0.43665
+            },
+            {
+              "year": 2016,
+              "value": 0.44335
+            },
+            {
+              "year": 2017,
+              "value": 0.42587
+            },
+            {
+              "year": 2018,
+              "value": 0.37056
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": 0.32786
+            },
+            {
+              "year": 2021,
+              "value": 0.27123
+            },
+            {
+              "year": 2022,
+              "value": 0.32953
+            },
+            {
+              "year": 2023,
+              "value": 0.33347
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 385.92478
+            },
+            {
+              "year": 2011,
+              "value": 410.68891
+            },
+            {
+              "year": 2012,
+              "value": 340.94423
+            },
+            {
+              "year": 2013,
+              "value": 359.00481
+            },
+            {
+              "year": 2014,
+              "value": 574.91761
+            },
+            {
+              "year": 2015,
+              "value": 500.97138
+            },
+            {
+              "year": 2016,
+              "value": 531.44617
+            },
+            {
+              "year": 2017,
+              "value": 385.02378
+            },
+            {
+              "year": 2018,
+              "value": 349.49117
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": 371.97029
+            },
+            {
+              "year": 2021,
+              "value": 406.58119
+            },
+            {
+              "year": 2022,
+              "value": 462.47421
+            },
+            {
+              "year": 2023,
+              "value": 507.75814
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 8.0
+            },
+            {
+              "year": 2011,
+              "value": 13.0
+            },
+            {
+              "year": 2012,
+              "value": 9.0
+            },
+            {
+              "year": 2013,
+              "value": 18.0
+            },
+            {
+              "year": 2014,
+              "value": 15.0
+            },
+            {
+              "year": 2015,
+              "value": 17.0
+            },
+            {
+              "year": 2016,
+              "value": 9.0
+            },
+            {
+              "year": 2017,
+              "value": 19.0
+            },
+            {
+              "year": 2018,
+              "value": 8.0
+            },
+            {
+              "year": 2019,
+              "value": 16.0
+            },
+            {
+              "year": 2020,
+              "value": 12.0
+            },
+            {
+              "year": 2021,
+              "value": 15.0
+            },
+            {
+              "year": 2022,
+              "value": 9.0
+            },
+            {
+              "year": 2023,
+              "value": 18.0
+            },
+            {
+              "year": 2024,
+              "value": 15.0
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 36.5
+            },
+            {
+              "year": 2011,
+              "value": 39.2121959962
+            },
+            {
+              "year": 2012,
+              "value": 47.5
+            },
+            {
+              "year": 2013,
+              "value": 45.96
+            },
+            {
+              "year": 2014,
+              "value": 53.0
+            },
+            {
+              "year": 2015,
+              "value": 59.7629501372
+            },
+            {
+              "year": 2016,
+              "value": 65.8804491943
+            },
+            {
+              "year": 2017,
+              "value": 71.5816646195
+            },
+            {
+              "year": 2018,
+              "value": 73.479728437
+            },
+            {
+              "year": 2019,
+              "value": 81.2025964435
+            },
+            {
+              "year": 2020,
+              "value": 80.53018608
+            },
+            {
+              "year": 2021,
+              "value": 82.74901607
+            },
+            {
+              "year": 2022,
+              "value": 82.59801121
+            },
+            {
+              "year": 2023,
+              "value": 85.39514799
+            },
+            {
+              "year": 2024,
+              "value": 87.85528605
+            },
+            {
+              "year": 2025,
+              "value": 89.95280918
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 40.1473130677601
+            },
+            {
+              "year": 2011,
+              "value": 40.9971303230342
+            },
+            {
+              "year": 2012,
+              "value": 39.7898301713494
+            },
+            {
+              "year": 2013,
+              "value": 43.4415513820508
+            },
+            {
+              "year": 2014,
+              "value": 36.5061833752317
+            },
+            {
+              "year": 2015,
+              "value": 16.9840779616817
+            },
+            {
+              "year": 2016,
+              "value": 18.4424705219172
+            },
+            {
+              "year": 2017,
+              "value": 18.4952181840988
+            },
+            {
+              "year": 2018,
+              "value": 18.4668840173132
+            },
+            {
+              "year": 2019,
+              "value": 17.5649349958823
+            },
+            {
+              "year": 2020,
+              "value": 15.681961032421
+            },
+            {
+              "year": 2021,
+              "value": 16.9670005542705
+            },
+            {
+              "year": 2022,
+              "value": 21.9748960011818
+            },
+            {
+              "year": 2023,
+              "value": 24.177789153066
+            },
+            {
+              "year": 2024,
+              "value": 22.8587994049653
+            },
+            {
+              "year": 2025,
+              "value": 18.0094548978807
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": 44.6711883544922
+            },
+            {
+              "year": 2012,
+              "value": 46.6885414123535
+            },
+            {
+              "year": 2013,
+              "value": 47.5057106018066
+            },
+            {
+              "year": 2014,
+              "value": 50.3342781066895
+            },
+            {
+              "year": 2015,
+              "value": 51.2845802307129
+            },
+            {
+              "year": 2016,
+              "value": 51.6516418457031
+            },
+            {
+              "year": 2017,
+              "value": 54.4492301940918
+            },
+            {
+              "year": 2018,
+              "value": 52.6140899658203
+            },
+            {
+              "year": 2019,
+              "value": 55.0202903747559
+            },
+            {
+              "year": 2020,
+              "value": 28.0893898010254
+            },
+            {
+              "year": 2021,
+              "value": 31.3687000274658
+            },
+            {
+              "year": 2022,
+              "value": 32.3416213989258
+            },
+            {
+              "year": 2023,
+              "value": 31.4717502593994
+            },
+            {
+              "year": 2024,
+              "value": null
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 12927.5646212416
+            },
+            {
+              "year": 2011,
+              "value": 13614.2604272802
+            },
+            {
+              "year": 2012,
+              "value": 14463.7404635027
+            },
+            {
+              "year": 2013,
+              "value": 15232.0771293804
+            },
+            {
+              "year": 2014,
+              "value": 16393.8095308303
+            },
+            {
+              "year": 2015,
+              "value": 17525.1404835991
+            },
+            {
+              "year": 2016,
+              "value": 19201.7453161516
+            },
+            {
+              "year": 2017,
+              "value": 20499.3442145104
+            },
+            {
+              "year": 2018,
+              "value": 21548.8700973441
+            },
+            {
+              "year": 2019,
+              "value": 23461.2875330597
+            },
+            {
+              "year": 2020,
+              "value": 22245.4328793441
+            },
+            {
+              "year": 2021,
+              "value": 24083.5988182437
+            },
+            {
+              "year": 2022,
+              "value": 26891.9730070246
+            },
+            {
+              "year": 2023,
+              "value": 29247.8937202355
+            },
+            {
+              "year": 2024,
+              "value": 31552.1489834288
+            },
+            {
+              "year": 2025,
+              "value": 33814.7696296148
+            }
+          ]
+        }
+      }
+    },
+    "PAN": {
+      "indicators": {
+        "GB.XPD.RSDV.GD.ZS": {
+          "name": "Research and development expenditure (% of GDP)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "% of GDP",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 0.14075
+            },
+            {
+              "year": 2011,
+              "value": 0.16818
+            },
+            {
+              "year": 2012,
+              "value": 0.07323
+            },
+            {
+              "year": 2013,
+              "value": 0.06028
+            },
+            {
+              "year": 2014,
+              "value": 0.11935
+            },
+            {
+              "year": 2015,
+              "value": 0.10422
+            },
+            {
+              "year": 2016,
+              "value": 0.12829
+            },
+            {
+              "year": 2017,
+              "value": 0.13083
+            },
+            {
+              "year": 2018,
+              "value": 0.13355
+            },
+            {
+              "year": 2019,
+              "value": 0.13613
+            },
+            {
+              "year": 2020,
+              "value": 0.23246
+            },
+            {
+              "year": 2021,
+              "value": 0.17691
+            },
+            {
+              "year": 2022,
+              "value": 0.18253
+            },
+            {
+              "year": 2023,
+              "value": 0.1571
+            },
+            {
+              "year": 2024,
+              "value": 0.19648
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "SP.POP.SCIE.RD.P6": {
+          "name": "Researchers in R&D (per million people)",
+          "source": "World Bank / UNESCO UIS",
+          "unit": "per million people",
+          "dimension": "science",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": 119.64866
+            },
+            {
+              "year": 2012,
+              "value": 38.1076
+            },
+            {
+              "year": 2013,
+              "value": 39.55467
+            },
+            {
+              "year": 2014,
+              "value": 92.78364
+            },
+            {
+              "year": 2015,
+              "value": 90.68303
+            },
+            {
+              "year": 2016,
+              "value": 96.8879
+            },
+            {
+              "year": 2017,
+              "value": 105.81058
+            },
+            {
+              "year": 2018,
+              "value": 107.17185
+            },
+            {
+              "year": 2019,
+              "value": 110.65703
+            },
+            {
+              "year": 2020,
+              "value": 167.55608
+            },
+            {
+              "year": 2021,
+              "value": 134.74424
+            },
+            {
+              "year": 2022,
+              "value": 142.28474
+            },
+            {
+              "year": 2023,
+              "value": 253.27142
+            },
+            {
+              "year": 2024,
+              "value": 250.47421
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IP.PAT.RESD": {
+          "name": "Patent applications, residents",
+          "source": "WIPO / World Bank",
+          "unit": "applications",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": null
+            },
+            {
+              "year": 2011,
+              "value": 21.0
+            },
+            {
+              "year": 2012,
+              "value": null
+            },
+            {
+              "year": 2013,
+              "value": 9.0
+            },
+            {
+              "year": 2014,
+              "value": 13.0
+            },
+            {
+              "year": 2015,
+              "value": 14.0
+            },
+            {
+              "year": 2016,
+              "value": 68.0
+            },
+            {
+              "year": 2017,
+              "value": 33.0
+            },
+            {
+              "year": 2018,
+              "value": 135.0
+            },
+            {
+              "year": 2019,
+              "value": 34.0
+            },
+            {
+              "year": 2020,
+              "value": 22.0
+            },
+            {
+              "year": 2021,
+              "value": 35.0
+            },
+            {
+              "year": 2022,
+              "value": null
+            },
+            {
+              "year": 2023,
+              "value": null
+            },
+            {
+              "year": 2024,
+              "value": 11.0
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "IT.NET.USER.ZS": {
+          "name": "Individuals using the Internet (% of population)",
+          "source": "ITU / World Bank",
+          "unit": "% of population",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 40.1
+            },
+            {
+              "year": 2011,
+              "value": 42.7
+            },
+            {
+              "year": 2012,
+              "value": 40.301895221
+            },
+            {
+              "year": 2013,
+              "value": 44.03
+            },
+            {
+              "year": 2014,
+              "value": 44.9238152578
+            },
+            {
+              "year": 2015,
+              "value": 51.2054249949
+            },
+            {
+              "year": 2016,
+              "value": 54.0
+            },
+            {
+              "year": 2017,
+              "value": 59.9506309039
+            },
+            {
+              "year": 2018,
+              "value": 61.8055313202
+            },
+            {
+              "year": 2019,
+              "value": 63.6284147731
+            },
+            {
+              "year": 2020,
+              "value": 64.82430267
+            },
+            {
+              "year": 2021,
+              "value": 66.04270172
+            },
+            {
+              "year": 2022,
+              "value": 67.2838974
+            },
+            {
+              "year": 2023,
+              "value": 68.54851592
+            },
+            {
+              "year": 2024,
+              "value": 72.77149963
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "TX.VAL.TECH.MF.ZS": {
+          "name": "High-technology exports (% of manufactured exports)",
+          "source": "World Bank",
+          "unit": "% of manufactured exports",
+          "dimension": "technology",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 0.826039249213509
+            },
+            {
+              "year": 2011,
+              "value": 1.44990604049757
+            },
+            {
+              "year": 2012,
+              "value": 0.41967918324194
+            },
+            {
+              "year": 2013,
+              "value": 0.0461195017892019
+            },
+            {
+              "year": 2014,
+              "value": 0.195655792189705
+            },
+            {
+              "year": 2015,
+              "value": 0.000467295873914452
+            },
+            {
+              "year": 2016,
+              "value": 1.15654400726274
+            },
+            {
+              "year": 2017,
+              "value": 0.294864160259367
+            },
+            {
+              "year": 2018,
+              "value": 0.1253387935194
+            },
+            {
+              "year": 2019,
+              "value": 0.295190561101589
+            },
+            {
+              "year": 2020,
+              "value": 0.743662485653838
+            },
+            {
+              "year": 2021,
+              "value": 0.260062226704829
+            },
+            {
+              "year": 2022,
+              "value": 0.233624548388428
+            },
+            {
+              "year": 2023,
+              "value": 1.00049164015675
+            },
+            {
+              "year": 2024,
+              "value": 1.7673082163249
+            },
+            {
+              "year": 2025,
+              "value": 2.53360195690973
+            }
+          ]
+        },
+        "SE.TER.ENRR": {
+          "name": "School enrollment, tertiary (% gross)",
+          "source": "UNESCO UIS / World Bank",
+          "unit": "% gross",
+          "dimension": "human",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 43.9639511108398
+            },
+            {
+              "year": 2011,
+              "value": 41.8858795166016
+            },
+            {
+              "year": 2012,
+              "value": 43.6626510620117
+            },
+            {
+              "year": 2013,
+              "value": null
+            },
+            {
+              "year": 2014,
+              "value": 44.6253509521484
+            },
+            {
+              "year": 2015,
+              "value": 47.5819396972656
+            },
+            {
+              "year": 2016,
+              "value": 48.3800010681152
+            },
+            {
+              "year": 2017,
+              "value": null
+            },
+            {
+              "year": 2018,
+              "value": null
+            },
+            {
+              "year": 2019,
+              "value": null
+            },
+            {
+              "year": 2020,
+              "value": 44.9372901916504
+            },
+            {
+              "year": 2021,
+              "value": 52.7147789001465
+            },
+            {
+              "year": 2022,
+              "value": 57.8162803649902
+            },
+            {
+              "year": 2023,
+              "value": 53.6949615478516
+            },
+            {
+              "year": 2024,
+              "value": 53.9066886901855
+            },
+            {
+              "year": 2025,
+              "value": null
+            }
+          ]
+        },
+        "NY.GDP.PCAP.PP.CD": {
+          "name": "GDP per capita, PPP (current international $)",
+          "source": "World Bank",
+          "unit": "current international $",
+          "dimension": "development",
+          "source_last_updated": "2026-12-16",
+          "observations": [
+            {
+              "year": 2010,
+              "value": 15572.578718933
+            },
+            {
+              "year": 2011,
+              "value": 17473.7651401424
+            },
+            {
+              "year": 2012,
+              "value": 19473.2514820186
+            },
+            {
+              "year": 2013,
+              "value": 21923.6750939531
+            },
+            {
+              "year": 2014,
+              "value": 24376.0808685086
+            },
+            {
+              "year": 2015,
+              "value": 27245.2788533669
+            },
+            {
+              "year": 2016,
+              "value": 30276.7088405833
+            },
+            {
+              "year": 2017,
+              "value": 33533.3260079329
+            },
+            {
+              "year": 2018,
+              "value": 32463.5403500842
+            },
+            {
+              "year": 2019,
+              "value": 33239.7332276185
+            },
+            {
+              "year": 2020,
+              "value": 27017.0033790904
+            },
+            {
+              "year": 2021,
+              "value": 30932.7627809145
+            },
+            {
+              "year": 2022,
+              "value": 36327.3688315139
+            },
+            {
+              "year": 2023,
+              "value": 39848.366200483
+            },
+            {
+              "year": 2024,
+              "value": 41433.2615760457
+            },
+            {
+              "year": 2025,
+              "value": 43912.8528496143
+            }
+          ]
+        }
+      }
+    }
+  }
+}

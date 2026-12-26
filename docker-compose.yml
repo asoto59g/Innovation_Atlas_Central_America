@@ -1,0 +1,79 @@
+# Atlas of Innovation — Central America
+# 100% Free, Open-Source, Self-Hosted PostgreSQL/PostGIS Stack (Zero API Keys)
+#
+# Quick start:
+#   docker compose up -d
+#   -> PostGIS DB:     localhost:5432  (db: atlas_ca)
+#   -> PostgREST API:  http://localhost:3000 (anonymous read-only, zero auth)
+#
+# Optional GIS (QGIS OGC API Features) and local web server:
+#   docker compose --profile gis --profile web up -d
+#   -> pg_featureserv: http://localhost:9000
+#   -> Static portal:  http://localhost:8080
+
+services:
+  db:
+    image: postgis/postgis:16-3.4
+    container_name: atlas_ca_postgis
+    restart: unless-stopped
+    environment:
+      POSTGRES_DB: ${POSTGRES_DB:-atlas_ca}
+      POSTGRES_USER: ${POSTGRES_USER:-atlas}
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:-atlas_local_dev}
+    ports:
+      - "${POSTGRES_PORT:-5432}:5432"
+    volumes:
+      - pgdata:/var/lib/postgresql/data
+      - ./db/init/001_schema.sql:/docker-entrypoint-initdb.d/001_schema.sql:ro
+      - ./db/init/002_api_views.sql:/docker-entrypoint-initdb.d/002_api_views.sql:ro
+      - ./db/seed/003_seed_data.sql:/docker-entrypoint-initdb.d/003_seed_data.sql:ro
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U ${POSTGRES_USER:-atlas} -d ${POSTGRES_DB:-atlas_ca}"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+
+  api:
+    image: postgrest/postgrest:latest
+    container_name: atlas_ca_postgrest
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGRST_DB_URI: postgres://${POSTGRES_USER:-atlas}:${POSTGRES_PASSWORD:-atlas_local_dev}@db:5432/${POSTGRES_DB:-atlas_ca}
+      PGRST_DB_SCHEMAS: api
+      PGRST_DB_ANON_ROLE: web_anon
+      PGRST_OPENAPI_SERVER_PROXY_URI: http://localhost:${API_PORT:-3000}
+    ports:
+      - "${API_PORT:-3000}:3000"
+
+  # Optional: OGC API - Features server for QGIS (open-source, zero auth)
+  features:
+    profiles: ["gis"]
+    image: pramsey/pg_featureserv:latest
+    container_name: atlas_ca_featureserv
+    restart: unless-stopped
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      DATABASE_URL: postgres://${POSTGRES_USER:-atlas}:${POSTGRES_PASSWORD:-atlas_local_dev}@db:5432/${POSTGRES_DB:-atlas_ca}?sslmode=disable
+      PGFS_SERVER_HTTPPORT: "9000"
+      PGFS_SERVER_CORSORIGINS: "*"
+    ports:
+      - "${FEATURES_PORT:-9000}:9000"
+
+  # Optional: serve static frontend locally on port 8080
+  web:
+    profiles: ["web"]
+    image: nginx:alpine
+    container_name: atlas_ca_web
+    restart: unless-stopped
+    ports:
+      - "${WEB_PORT:-8080}:80"
+    volumes:
+      - .:/usr/share/nginx/html:ro
+
+volumes:
+  pgdata:
