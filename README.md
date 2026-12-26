@@ -1,4 +1,7 @@
 # Atlas of Innovation — Central America
+<img width="1165" height="581" alt="preview" src="https://github.com/user-attachments/assets/ce20c49f-1cf7-4980-b35e-161a15ba0045" />
+
+
 # Atlas de Innovación — América Central
 
 Bilingual, open-source regional atlas for exploring science, technology, research institutions, and territorial development across all **7 Central American countries** and **97 ADM1 subnational territories** (departments, provinces, districts, comarcas).
